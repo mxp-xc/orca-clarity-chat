@@ -1,0 +1,46 @@
+{
+  "manifestVersion": 2,
+  "id": "clarity-chat",
+  "name": "Clarity Chat Themes for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "High-readability light & dark themes for Orca with clear chat typography hierarchy (soft bold, accented inline code badges, subtle sidebar tint) while keeping Settings UI clean and native.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "clarity-ice-blue",
+        "title": "Clarity · Ice Blue",
+        "path": "themes/clarity-ice-blue.json"
+      },
+      {
+        "id": "clarity-warm-amber",
+        "title": "Clarity · Warm Amber",
+        "path": "themes/clarity-warm-amber.json"
+      },
+      {
+        "id": "clarity-mint-teal",
+        "title": "Clarity · Mint Teal",
+        "path": "themes/clarity-mint-teal.json"
+      },
+      {
+        "id": "clarity-ice-blue-light",
+        "title": "Clarity · Ice Blue Light",
+        "path": "themes/clarity-ice-blue-light.json"
+      },
+      {
+        "id": "clarity-warm-amber-light",
+        "title": "Clarity · Warm Amber Light",
+        "path": "themes/clarity-warm-amber-light.json"
+      },
+      {
+        "id": "clarity-mint-teal-light",
+        "title": "Clarity · Mint Teal Light",
+        "path": "themes/clarity-mint-teal-light.json"
+      }
+    ]
+  }
+}
