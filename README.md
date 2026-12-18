@@ -1,5 +1,7 @@
 # Clarity Chat Themes for Orca
 
+![Clarity Chat Themes Cover](assets/cover.png)
+
 High-readability light & dark themes for [Orca](https://orca.dev), designed to make agent conversations easier to scan without overwhelming the rest of the interface.
 
 ## Highlights

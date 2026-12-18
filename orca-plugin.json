@@ -2,8 +2,12 @@
   "manifestVersion": 2,
   "id": "clarity-chat",
   "name": "Clarity Chat Themes for Orca",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Clarity Chat Themes for Orca showing Ice Blue Dark on the left and Mint Teal Light on the right, with Warm Amber also included."
+  },
   "description": "High-readability light & dark themes for Orca with clear chat typography hierarchy (soft bold, accented inline code badges, subtle sidebar tint) while keeping Settings UI clean and native.",
   "license": "MIT",
   "engines": {
